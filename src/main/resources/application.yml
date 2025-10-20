@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: rabbitmq-consumer
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: admin
+    password: admin123
+    virtual-host: /demo_vhost
+    static-exchange: order.exchange
+    static-queue: order.queue
+    static-routing-key: order.key
+server:
+  port: 8081
